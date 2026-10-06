@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{BEE85D9A-4840-4870-81D7-F29197E40695}" SchemaVersion="133">
 	<Containers>
-		<WorkUnit Name="Default Work Unit" ID="{BEE85D9A-4840-4870-81D7-F29197E40695}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{BEE85D9A-4840-4870-81D7-F29197E40695}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="System Sounds" ID="{1CF1CB98-9348-4848-B419-9336F0D2D60E}" ShortID="954437078">
+					<ChildrenList>
+						<Sound Name="b1p" ID="{AFA46B6F-1217-4958-860A-4CA83AE710A5}" ShortID="715078551">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{44456F86-2D0C-43D1-9FB0-2F36E2EB7553}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{22CA1D75-A607-4E2B-BDE1-8388A6C76384}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="b1p" ID="{45C46D81-4280-4C94-8D97-CA1B1D1AD8D6}">
+									<Language>SFX</Language>
+									<AudioFile>b1p.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="338525556"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="b1p" ID="{45C46D81-4280-4C94-8D97-CA1B1D1AD8D6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Containers>
 </WwiseDocument>

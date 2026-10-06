@@ -1,0 +1,47 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{4E9D1FF1-7E7B-457C-BD44-5E1F78DE13D4}",
+    "Language": "SFX",
+    "Hash": "{412BBE69-2053-183B-151B-143801FF4D0F}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\System Sounds\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "338525556",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "b1p.wav",
+      "CachePath": "53/{53C41218-8A30-9A02-1FE9-660D0D676383}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3965645895",
+      "Name": "Play_b1p",
+      "ObjectPath": "\\Events\\Default Work Unit\\System Sounds\\Play_b1p",
+      "GUID": "{D11A4020-431A-41C3-ADB2-AD66342922B0}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
+      "MediaRefs": [
+       {
+        "Id": "338525556"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{AFEEB82B-3C04-9B19-9E89-DBAE95721404}"
+ }
+}

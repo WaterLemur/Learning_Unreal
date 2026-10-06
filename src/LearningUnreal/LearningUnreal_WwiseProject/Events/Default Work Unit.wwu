@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D8843A0A-3E02-4688-A79D-BC7FB7EE9CF7}" SchemaVersion="133">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{D8843A0A-3E02-4688-A79D-BC7FB7EE9CF7}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D8843A0A-3E02-4688-A79D-BC7FB7EE9CF7}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="System Sounds" ID="{BA134830-DA66-419E-9EF4-2BC31F714A34}" ShortID="237355099">
+					<ChildrenList>
+						<Event Name="Play_b1p" ID="{D11A4020-431A-41C3-ADB2-AD66342922B0}">
+							<ChildrenList>
+								<Action Name="" ID="{7CBB67D2-B642-44B0-8841-33F5AF18532F}" ShortID="950316563">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="b1p" ID="{AFA46B6F-1217-4958-860A-4CA83AE710A5}" WorkUnitID="{BEE85D9A-4840-4870-81D7-F29197E40695}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

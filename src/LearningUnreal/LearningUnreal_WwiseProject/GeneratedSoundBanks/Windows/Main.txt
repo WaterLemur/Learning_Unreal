@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3965645895	Play_b1p			\Default Work Unit\System Sounds\Play_b1p	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	338525556	b1p	.cache\53\{53C41218-8A30-9A02-1FE9-660D0D676383}.wem		\Containers\Default Work Unit\System Sounds\b1p		144096
+
